@@ -1,0 +1,14 @@
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/bin/Debug/net8.0/G-Net-29-OOP01
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/bin/Debug/net8.0/G-Net-29-OOP01.deps.json
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/bin/Debug/net8.0/G-Net-29-OOP01.runtimeconfig.json
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/bin/Debug/net8.0/G-Net-29-OOP01.dll
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/bin/Debug/net8.0/G-Net-29-OOP01.pdb
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/obj/Debug/net8.0/G-Net-29-OOP01.GeneratedMSBuildEditorConfig.editorconfig
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/obj/Debug/net8.0/G-Net-29-OOP01.AssemblyInfoInputs.cache
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/obj/Debug/net8.0/G-Net-29-OOP01.AssemblyInfo.cs
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/obj/Debug/net8.0/G-Net-29-OOP01.csproj.CoreCompileInputs.cache
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/obj/Debug/net8.0/G-Net-29-OOP01.dll
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/obj/Debug/net8.0/refint/G-Net-29-OOP01.dll
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/obj/Debug/net8.0/G-Net-29-OOP01.pdb
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/obj/Debug/net8.0/G-Net-29-OOP01.genruntimeconfig.cache
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/G-Net-29-OOP01/obj/Debug/net8.0/ref/G-Net-29-OOP01.dll

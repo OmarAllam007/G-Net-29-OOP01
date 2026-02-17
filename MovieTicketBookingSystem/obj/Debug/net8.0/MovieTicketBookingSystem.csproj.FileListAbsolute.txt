@@ -1,0 +1,14 @@
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/bin/Debug/net8.0/MovieTicketBookingSystem
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/bin/Debug/net8.0/MovieTicketBookingSystem.deps.json
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/bin/Debug/net8.0/MovieTicketBookingSystem.runtimeconfig.json
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/bin/Debug/net8.0/MovieTicketBookingSystem.dll
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/bin/Debug/net8.0/MovieTicketBookingSystem.pdb
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/obj/Debug/net8.0/MovieTicketBookingSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/obj/Debug/net8.0/MovieTicketBookingSystem.AssemblyInfoInputs.cache
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/obj/Debug/net8.0/MovieTicketBookingSystem.AssemblyInfo.cs
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/obj/Debug/net8.0/MovieTicketBookingSystem.csproj.CoreCompileInputs.cache
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/obj/Debug/net8.0/MovieTicketBookingSystem.dll
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/obj/Debug/net8.0/refint/MovieTicketBookingSystem.dll
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/obj/Debug/net8.0/MovieTicketBookingSystem.pdb
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/obj/Debug/net8.0/MovieTicketBookingSystem.genruntimeconfig.cache
+/Users/omargarana/ASPNET/LearningConsoleApps/G-Net-29-OOP01/MovieTicketBookingSystem/obj/Debug/net8.0/ref/MovieTicketBookingSystem.dll
